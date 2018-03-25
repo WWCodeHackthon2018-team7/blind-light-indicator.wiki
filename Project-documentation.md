@@ -8,3 +8,5 @@ Photo documenting the board set up with the functional light sensor, servo and t
 
 New video of servo in motion, running on input from light sensor (Sunday, clean background): 
 [https://drive.google.com/open?id=1EcQVF-vCjJlXHiayRlIg3FmcKOvH_nYt](https://drive.google.com/open?id=1EcQVF-vCjJlXHiayRlIg3FmcKOvH_nYt)
+
+Also a YouTube link to the above video: [https://youtu.be/TdV1Mr-QqQ4](https://youtu.be/TdV1Mr-QqQ4)
