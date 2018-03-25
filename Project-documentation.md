@@ -3,3 +3,6 @@ Photo documenting the board set up (representing the functional light sensor and
 Video of servo in motion:
 [https://drive.google.com/file/d/1ziSbw1FgKmLtE0APPuohq7LuYfizY0fO/view?usp=sharing](https://drive.google.com/file/d/1ziSbw1FgKmLtE0APPuohq7LuYfizY0fO/view?usp=sharing)
 
+Photo documenting the board set up with the functional light sensor, servo and temperature sensor:
+[https://drive.google.com/open?id=1s8VLbebH0vKmyvlUlJo9BwCdGEbhmnx7](https://drive.google.com/open?id=1s8VLbebH0vKmyvlUlJo9BwCdGEbhmnx7)
+
