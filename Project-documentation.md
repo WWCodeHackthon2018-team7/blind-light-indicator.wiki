@@ -6,3 +6,5 @@ Video of servo in motion:
 Photo documenting the board set up with the functional light sensor, servo and temperature sensor:
 [https://drive.google.com/open?id=1s8VLbebH0vKmyvlUlJo9BwCdGEbhmnx7](https://drive.google.com/open?id=1s8VLbebH0vKmyvlUlJo9BwCdGEbhmnx7)
 
+New video of servo in motion, running on input from light sensor (Sunday, clean background): 
+[https://drive.google.com/open?id=1EcQVF-vCjJlXHiayRlIg3FmcKOvH_nYt](https://drive.google.com/open?id=1EcQVF-vCjJlXHiayRlIg3FmcKOvH_nYt)
